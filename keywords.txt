@@ -1,0 +1,44 @@
+#	####################################################
+#	СИНТАКСИЧЕСКАЯ РАСКРАСКА ДЛЯ БИБИЛИОТЕКИ:
+#	iarduino_CO2_SCD4x
+#	####################################################
+#	ТИПЫ ДАННЫХ:							   (KEYWORD1)
+	iarduino_CO2_SCD4x	KEYWORD1
+#	####################################################
+#	МЕТОДЫ И ФУНКЦИИ:						   (KEYWORD2)
+	begin	KEYWORD2
+	setCalcPeriodic	KEYWORD2
+	getCalcPeriodic	KEYWORD2
+	setCalcSingle	KEYWORD2
+	getReadyData	KEYWORD2
+	getCO2	KEYWORD2
+	getHum	KEYWORD2
+	getTem	KEYWORD2
+	getSN	KEYWORD2
+	getType	KEYWORD2
+	setTemOffset	KEYWORD2
+	getTemOffset	KEYWORD2
+	setAltitude	KEYWORD2
+	getAltitude	KEYWORD2
+	setPressure	KEYWORD2
+	setCalibForced	KEYWORD2
+	setCalibAuto	KEYWORD2
+	getCalibAuto	KEYWORD2
+	reset	KEYWORD2
+	selfTest	KEYWORD2
+	sleep	KEYWORD2
+	saveSettings	KEYWORD2
+	clearSettings	KEYWORD2
+	setCommand	KEYWORD2
+	getRegister	KEYWORD2
+	getCRC8	KEYWORD2
+#	####################################################
+#	КОНСТАНТЫ:								   (LITERAL1)
+	SCD4X_STOP	LITERAL1
+	SCD4X_START	LITERAL1
+	SCD4X_START_LOWPWR	LITERAL1
+	SCD4X_ALL	LITERAL1
+	SCD4X_RHT	LITERAL1
+	SENSOR_SCD40	LITERAL1
+	SENSOR_SCD41	LITERAL1
+	SENSOR_SCD42	LITERAL1
